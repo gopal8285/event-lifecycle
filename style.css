@@ -1,0 +1,24 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.grandparent{
+  background-color: rgb(7, 193, 255);
+  padding: 95px;
+
+}
+
+.parent{
+  background-color: rgb(255, 7, 231);
+  padding: 70px;
+  margin: 70px;
+}
+
+.child{
+  background-color: lightseagreen;
+  padding: 50px;
+  margin: 50px;
+}
+
